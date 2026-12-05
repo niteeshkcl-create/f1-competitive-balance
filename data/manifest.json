@@ -1,0 +1,1146 @@
+[
+  {
+    "file": "data/raw/2000_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2000/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "9a1a84ccf54ea270f1e5f2efaf4a61a161b50f23c54cbfb92c74f84bbee91836",
+    "retrieved_utc": "2026-12-02T21:20:15.376054+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2000_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2000/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "3e9f2149f70261124024295466abbe72270a933583e606d75394653b300424c5",
+    "retrieved_utc": "2026-12-02T21:20:16.721282+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2000_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2000/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "54071059f663c241f9277beea7cca18fc75c202a4bfa11ae716b300298f8eeef",
+    "retrieved_utc": "2026-12-02T21:20:18.156404+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2000_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2000/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "50998f6aec3c0e8aeb769ff141a57e010c90b9171d5f2420319f472e91219dba",
+    "retrieved_utc": "2026-12-02T21:20:19.483291+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2000_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2000.json?limit=100",
+    "kind": "calendar",
+    "sha256": "e041b6332dd497d8c6de9f8cac75709675c601ee5d77c7e2f7b21aba684150e1",
+    "retrieved_utc": "2026-12-02T21:24:37.120672+00:00",
+    "total": 17
+  },
+  {
+    "file": "data/raw/2001_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2001/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "733048756424dab38127ae8691031b992553e02cf65e0804bdb2fe75d6b12016",
+    "retrieved_utc": "2026-12-02T21:20:20.379710+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2001_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2001/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "46b0a8b6efcfef14ca3a5b72c98c0a3d4d615ec16901d9436ee050030350a14e",
+    "retrieved_utc": "2026-12-02T21:20:21.591441+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2001_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2001/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "89b7d9e0e765a886768c1a8608d192a1372d116d3d33f9744108687dcbe0f631",
+    "retrieved_utc": "2026-12-02T21:20:22.800659+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2001_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2001/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "d595a90411fae67a58ae9357c9118f3a51272cf9514fed1ebf108024fb7194a0",
+    "retrieved_utc": "2026-12-02T21:20:23.955621+00:00",
+    "total": 373
+  },
+  {
+    "file": "data/raw/2001_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2001.json?limit=100",
+    "kind": "calendar",
+    "sha256": "f05029f3917002865152c1f800ab6e4ad02c59bea2d1ae59c4f152659f6e5586",
+    "retrieved_utc": "2026-12-02T21:24:38.240966+00:00",
+    "total": 17
+  },
+  {
+    "file": "data/raw/2002_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2002/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "42ea032094cbca86d37c6f0bf3cd330398b84e909c55fbfa5d89b0fdc7790080",
+    "retrieved_utc": "2026-12-02T21:20:25.142003+00:00",
+    "total": 359
+  },
+  {
+    "file": "data/raw/2002_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2002/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "5b3e8c266e9f1a52840f913f84fa69614463ae591be0ed045bf97811af8e244b",
+    "retrieved_utc": "2026-12-02T21:20:26.768187+00:00",
+    "total": 359
+  },
+  {
+    "file": "data/raw/2002_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2002/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "ad2e5b2b0a796379883f96beddf5d5f53b69521ea62152c3295d0cc38a08cbb6",
+    "retrieved_utc": "2026-12-02T21:20:27.964342+00:00",
+    "total": 359
+  },
+  {
+    "file": "data/raw/2002_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2002/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "c8916f9bde77ec36dcc5a43df5cf98c66800c0a96ce2fcf9442dedb1db943d8a",
+    "retrieved_utc": "2026-12-02T21:20:29.152841+00:00",
+    "total": 359
+  },
+  {
+    "file": "data/raw/2002_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2002.json?limit=100",
+    "kind": "calendar",
+    "sha256": "72af8e1890c1988ad2153427a9ad61d6ca9f5d79854a64479d5ebfa6d2b8901a",
+    "retrieved_utc": "2026-12-02T21:24:39.373054+00:00",
+    "total": 17
+  },
+  {
+    "file": "data/raw/2003_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2003/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "bcff822ad598ceecb5514c6879090054a39c5fc1a60c8c902e26bfed95031288",
+    "retrieved_utc": "2026-12-02T21:20:30.422148+00:00",
+    "total": 320
+  },
+  {
+    "file": "data/raw/2003_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2003/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "a7dd21eb31cdd78f41c147cc9df4b219cbc94477b6647913cbeaa8c8c360fcf9",
+    "retrieved_utc": "2026-12-02T21:20:31.610696+00:00",
+    "total": 320
+  },
+  {
+    "file": "data/raw/2003_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2003/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "6c7920bf89fd22526cdf419c43dd1cfc4baa822b698df1949d872572c83cc9fe",
+    "retrieved_utc": "2026-12-02T21:20:32.846816+00:00",
+    "total": 320
+  },
+  {
+    "file": "data/raw/2003_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2003/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "dda4b7a1c09fa3f967ba5937fc70a190a63aaa73243394bbe99d52f5da3bbc8e",
+    "retrieved_utc": "2026-12-02T21:20:33.979025+00:00",
+    "total": 320
+  },
+  {
+    "file": "data/raw/2003_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2003.json?limit=100",
+    "kind": "calendar",
+    "sha256": "7a34bd9dfe90e795fe1aac872398903942b2d84da5597d2e380d73c3bce370f4",
+    "retrieved_utc": "2026-12-02T21:24:40.504695+00:00",
+    "total": 16
+  },
+  {
+    "file": "data/raw/2004_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2004/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "d9f14728961f02d42f7bafeb384b21d92cf4b1503478d4337047453ce55a577d",
+    "retrieved_utc": "2026-12-02T21:20:35.205370+00:00",
+    "total": 360
+  },
+  {
+    "file": "data/raw/2004_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2004/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "bb68e847f7a291fa6bb57a530c762ba2d35b1b8c1e26380e717b95e59f35e394",
+    "retrieved_utc": "2026-12-02T21:20:36.454425+00:00",
+    "total": 360
+  },
+  {
+    "file": "data/raw/2004_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2004/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "eb76ce955f240e1c87febafb23813af332bc44b852a7926af936d0db955d408b",
+    "retrieved_utc": "2026-12-02T21:20:37.632960+00:00",
+    "total": 360
+  },
+  {
+    "file": "data/raw/2004_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2004/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "7a3a2de55ad7fc636d8ca3cf1632efeb026313f9593b47e9e923f290395e2791",
+    "retrieved_utc": "2026-12-02T21:20:53.991626+00:00",
+    "total": 360
+  },
+  {
+    "file": "data/raw/2004_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2004.json?limit=100",
+    "kind": "calendar",
+    "sha256": "a533bdf97ebbcdcaac92387346b05ef40116e466331c887fe120fe62bf612578",
+    "retrieved_utc": "2026-12-02T21:24:41.691704+00:00",
+    "total": 18
+  },
+  {
+    "file": "data/raw/2005_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2005/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "8a6d8d78f2ea4c80a503b8311b843baf4fe38c42b7c5cb8f9070af87e8a691d2",
+    "retrieved_utc": "2026-12-02T21:21:26.085280+00:00",
+    "total": 376
+  },
+  {
+    "file": "data/raw/2005_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2005/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "57f4cbcc885601559ddce20f44776868b74c1f18c1018fe4e0c506e54631d385",
+    "retrieved_utc": "2026-12-02T21:21:28.170283+00:00",
+    "total": 376
+  },
+  {
+    "file": "data/raw/2005_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2005/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "81003d8ee55074c6f940cd6fe78be54c9db119819f19e8eb5ec7f78c8c64a2fa",
+    "retrieved_utc": "2026-12-02T21:21:29.100260+00:00",
+    "total": 376
+  },
+  {
+    "file": "data/raw/2005_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2005/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "5d779dfcf479621a6ee8d16532010898f2a14b7671d433d09f34b174f58e6f33",
+    "retrieved_utc": "2026-12-02T21:21:30.350796+00:00",
+    "total": 376
+  },
+  {
+    "file": "data/raw/2005_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2005.json?limit=100",
+    "kind": "calendar",
+    "sha256": "52a24d88be896fd8b8548b09e11b59dba31828b2b9512f1e85a9ba98d3d953c1",
+    "retrieved_utc": "2026-12-02T21:24:48.013133+00:00",
+    "total": 19
+  },
+  {
+    "file": "data/raw/2006_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2006/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "f10fac4022faf5ea188adf5439e6d226920ebc6d7bd9575373985449e676bdd4",
+    "retrieved_utc": "2026-12-02T21:21:31.532095+00:00",
+    "total": 396
+  },
+  {
+    "file": "data/raw/2006_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2006/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "5e73e2accaa430e4822e9475256b4a6b1207d91f9481727bc76df9ebe2672a78",
+    "retrieved_utc": "2026-12-02T21:21:32.900261+00:00",
+    "total": 396
+  },
+  {
+    "file": "data/raw/2006_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2006/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "12bc12e8b4f11206aad344287985c73103bfdfa9df460931915e5f8c6fbc57c6",
+    "retrieved_utc": "2026-12-02T21:21:34.089105+00:00",
+    "total": 396
+  },
+  {
+    "file": "data/raw/2006_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2006/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "e9446541c0ec674787834afc1be5bb0584803a131d8b7faa4d32a4482bbb2834",
+    "retrieved_utc": "2026-12-02T21:21:35.365693+00:00",
+    "total": 396
+  },
+  {
+    "file": "data/raw/2006_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2006.json?limit=100",
+    "kind": "calendar",
+    "sha256": "fc6ebb6409aa1019e88af785c64bd66bdff9c1da4126c73848005856bcccbf01",
+    "retrieved_utc": "2026-12-02T21:24:49.210018+00:00",
+    "total": 18
+  },
+  {
+    "file": "data/raw/2007_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2007/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "4d479a12ae2f77343419036674fc493283e324e8ab7a2c19e8490da862541643",
+    "retrieved_utc": "2026-12-02T21:21:36.620760+00:00",
+    "total": 374
+  },
+  {
+    "file": "data/raw/2007_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2007/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "ec12997e940633b2724b7392f7e23ded36c38ba228dfb4957c0d06df3b078109",
+    "retrieved_utc": "2026-12-02T21:21:37.826735+00:00",
+    "total": 374
+  },
+  {
+    "file": "data/raw/2007_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2007/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "2f07d420b0d3360ffd9dc8cabef8a1f5b18f7bee4cad6859c825021cb92f8dd8",
+    "retrieved_utc": "2026-12-02T21:21:39.087499+00:00",
+    "total": 374
+  },
+  {
+    "file": "data/raw/2007_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2007/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "d0710a7fddc2db2d8b3e32d27cadee8285fe12c5fa86a70b2b4c856a128c21b0",
+    "retrieved_utc": "2026-12-02T21:21:40.543339+00:00",
+    "total": 374
+  },
+  {
+    "file": "data/raw/2007_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2007.json?limit=100",
+    "kind": "calendar",
+    "sha256": "a26be33acf6f2912c9e6c45b0656368ca7101b75f8ee7b8c5ea00d47349e8d5d",
+    "retrieved_utc": "2026-12-02T21:24:50.337417+00:00",
+    "total": 17
+  },
+  {
+    "file": "data/raw/2008_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2008/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "946f1eb766c6c774b280905f7b11a87a5c380f4fa9282afbcab95457b49c0b18",
+    "retrieved_utc": "2026-12-02T21:21:41.754070+00:00",
+    "total": 368
+  },
+  {
+    "file": "data/raw/2008_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2008/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "d985d73bbc25fe6a12ab332e6a5350159e57994429a27deb603fa7df86c723ac",
+    "retrieved_utc": "2026-12-02T21:21:43.026974+00:00",
+    "total": 368
+  },
+  {
+    "file": "data/raw/2008_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2008/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "719876515e80f9f147741b8f49bef8ba57b7815dbad6c0c78bee28e7d8f1587b",
+    "retrieved_utc": "2026-12-02T21:21:44.332504+00:00",
+    "total": 368
+  },
+  {
+    "file": "data/raw/2008_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2008/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "57f4463c0dc992ccb35ba4f0e53c973d999a9580fca5279d20d52b5411fb47a1",
+    "retrieved_utc": "2026-12-02T21:21:45.542103+00:00",
+    "total": 368
+  },
+  {
+    "file": "data/raw/2008_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2008.json?limit=100",
+    "kind": "calendar",
+    "sha256": "1c8264785f51dae894513e8dd6ddc9969685663df32bbc4ef2335f2300371609",
+    "retrieved_utc": "2026-12-02T21:24:51.451240+00:00",
+    "total": 18
+  },
+  {
+    "file": "data/raw/2009_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2009/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "55c5b936a1554aee0ef445a6d46679adbb789f740b9e0b474204f3464ef7e783",
+    "retrieved_utc": "2026-12-02T21:21:46.730788+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2009_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2009/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "f9df43066b0f9dea20e1e2193345a2b6287f984a754f4ea58729e7098260a29f",
+    "retrieved_utc": "2026-12-02T21:21:47.950623+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2009_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2009/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "332aaea3fb2b031bc594176a64378d92dcaee04cc88e721633fde9fe3d12a01d",
+    "retrieved_utc": "2026-12-02T21:21:49.201620+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2009_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2009/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "4477d10a6e868a98125b7a926c414a539bbb797de05390848c801de517ad555a",
+    "retrieved_utc": "2026-12-02T21:21:55.627196+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2009_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2009.json?limit=100",
+    "kind": "calendar",
+    "sha256": "3e3b6679faf2dd14bb1617b7cac429d4402116f94ea91ea4eed7e494774455c0",
+    "retrieved_utc": "2026-12-02T21:24:52.760977+00:00",
+    "total": 17
+  },
+  {
+    "file": "data/raw/2010_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2010/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "94eacede98aba457866e61d6c4444220edae8d1eaab40369bb1099ce986dac20",
+    "retrieved_utc": "2026-12-02T21:22:27.548759+00:00",
+    "total": 456
+  },
+  {
+    "file": "data/raw/2010_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2010/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "d01cac4bed43e2a6dba72c265e269de98aa96e7a7b057e50586f621ee6af304a",
+    "retrieved_utc": "2026-12-02T21:22:28.781800+00:00",
+    "total": 456
+  },
+  {
+    "file": "data/raw/2010_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2010/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "f9abe870e5482ab0ea761eabe4300a6050eeae198992700885418dd77dbea9af",
+    "retrieved_utc": "2026-12-02T21:22:29.945822+00:00",
+    "total": 456
+  },
+  {
+    "file": "data/raw/2010_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2010/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "5d18507a6e0eb09930016ce5042781d23b193b6144dbfe8879aee72bc3eb4099",
+    "retrieved_utc": "2026-12-02T21:22:31.175437+00:00",
+    "total": 456
+  },
+  {
+    "file": "data/raw/2010_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2010/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "b2f185b1a9395b0194b33a29c8336aa8d85ef8990393e8921b7304a33167d25a",
+    "retrieved_utc": "2026-12-02T21:22:32.306556+00:00",
+    "total": 456
+  },
+  {
+    "file": "data/raw/2010_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2010.json?limit=100",
+    "kind": "calendar",
+    "sha256": "882024ca8ef79e3ba03764d1a4f98439df18d715482fedbb72ecbfda85fdda54",
+    "retrieved_utc": "2026-12-02T21:24:53.888003+00:00",
+    "total": 19
+  },
+  {
+    "file": "data/raw/2011_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2011/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "3d0eb6203dbc670aca31e2404ed535c76b5efade1889f6d6cddca2aa6b7691c7",
+    "retrieved_utc": "2026-12-02T21:22:33.524377+00:00",
+    "total": 454
+  },
+  {
+    "file": "data/raw/2011_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2011/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "9079e1674c20ab8dcc6dd624b16388c84f8261b0fcc21d67cdba8143aa4d13ac",
+    "retrieved_utc": "2026-12-02T21:22:34.726116+00:00",
+    "total": 454
+  },
+  {
+    "file": "data/raw/2011_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2011/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "0c3f6094242fa697c38291aa2706072c939c343588cef8071991d08ba6b90f02",
+    "retrieved_utc": "2026-12-02T21:22:36.259122+00:00",
+    "total": 454
+  },
+  {
+    "file": "data/raw/2011_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2011/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "301b18ff668a9f1b9ea0345b6d52c8157d608efc6a72ca1c922073194d64f7a4",
+    "retrieved_utc": "2026-12-02T21:22:37.473674+00:00",
+    "total": 454
+  },
+  {
+    "file": "data/raw/2011_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2011/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "57bf2eaf73ba98ca6552b5b2d8a2d54897c527a3a2dc57882c46e3461c7858d6",
+    "retrieved_utc": "2026-12-02T21:22:38.611477+00:00",
+    "total": 454
+  },
+  {
+    "file": "data/raw/2011_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2011.json?limit=100",
+    "kind": "calendar",
+    "sha256": "9f76b4b9567bd4a2c48d5a1dcbd31f5a90494a37e7b464381aebc033178c1cb2",
+    "retrieved_utc": "2026-12-02T21:27:14.227771+00:00",
+    "total": 19
+  },
+  {
+    "file": "data/raw/2012_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2012/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "65398575af4e7923a2670fb3462ad3f13f0242e15e60e452fb2734fbbc1831e3",
+    "retrieved_utc": "2026-12-02T21:22:39.968110+00:00",
+    "total": 478
+  },
+  {
+    "file": "data/raw/2012_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2012/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "dd4834cdb282573e99b66a5798b73aa90a38e8fec305f6728ee0fe9d07039d61",
+    "retrieved_utc": "2026-12-02T21:22:41.166279+00:00",
+    "total": 478
+  },
+  {
+    "file": "data/raw/2012_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2012/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "495bae7c452e8fd30a81c592ee9c422c55a1eb03831d55ba82b47135239007e6",
+    "retrieved_utc": "2026-12-02T21:22:42.429324+00:00",
+    "total": 478
+  },
+  {
+    "file": "data/raw/2012_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2012/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "4c13ef75a23f3eb099c64984bfc64896a636ca6397626078b32f1defa10d5ea3",
+    "retrieved_utc": "2026-12-02T21:22:43.679385+00:00",
+    "total": 478
+  },
+  {
+    "file": "data/raw/2012_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2012/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "ccd24f93302593d3ed4e2b86de8f79415da3cf8cec338562f6e98aab315a1bfd",
+    "retrieved_utc": "2026-12-02T21:22:44.852433+00:00",
+    "total": 478
+  },
+  {
+    "file": "data/raw/2012_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2012.json?limit=100",
+    "kind": "calendar",
+    "sha256": "680cbcab4b1521501ce02485b73efe0359bc4dd5750b4efe6b58fa1a203f7a6e",
+    "retrieved_utc": "2026-12-02T21:27:16.344683+00:00",
+    "total": 20
+  },
+  {
+    "file": "data/raw/2013_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2013/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "ecf1adfc423fe907a7d77c94b49a08c80b0c6d6168d70bfb37342c58059c8e50",
+    "retrieved_utc": "2026-12-02T21:22:46.231240+00:00",
+    "total": 418
+  },
+  {
+    "file": "data/raw/2013_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2013/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "29dbbdb89c4b91e106d3f188b25263a0762da1cbfe5fcb6c508ba69a0658d899",
+    "retrieved_utc": "2026-12-02T21:22:47.456710+00:00",
+    "total": 418
+  },
+  {
+    "file": "data/raw/2013_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2013/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "f18177365e10ec33f8189250f23e61bdda1ab7fc0723ccfa60e4172756a52853",
+    "retrieved_utc": "2026-12-02T21:22:48.656215+00:00",
+    "total": 418
+  },
+  {
+    "file": "data/raw/2013_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2013/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "5f6018dacb3064ece12d6dc26dd26a00abc7bbe1ac1dfda3cb4f0b5756ed4fac",
+    "retrieved_utc": "2026-12-02T21:22:49.878749+00:00",
+    "total": 418
+  },
+  {
+    "file": "data/raw/2013_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2013/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "288dfe9d3b930e9d7003b0ce7596de14056a03227ecbf1e115a7c2645b904ea1",
+    "retrieved_utc": "2026-12-02T21:22:56.264120+00:00",
+    "total": 418
+  },
+  {
+    "file": "data/raw/2013_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2013.json?limit=100",
+    "kind": "calendar",
+    "sha256": "406e06bc79a494cfc04d84c89078dd16ca526eace3b151cf8c47a64743d10d74",
+    "retrieved_utc": "2026-12-02T21:27:18.865199+00:00",
+    "total": 19
+  },
+  {
+    "file": "data/raw/2014_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2014/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "32fe0aa1fde8f0eb8d508774e83cd810762599ed4f425723c70b3f0ef46d48de",
+    "retrieved_utc": "2026-12-02T21:23:28.370215+00:00",
+    "total": 407
+  },
+  {
+    "file": "data/raw/2014_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2014/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "b87d750bd730a7073aa844ff10e3748fcae3a956d338fe32856f96e117da6aa3",
+    "retrieved_utc": "2026-12-02T21:23:29.630157+00:00",
+    "total": 407
+  },
+  {
+    "file": "data/raw/2014_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2014/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "918f7fecb73e9f8347dfec57a5a3dbadf91962bf4efeb8970be3e08364230bbb",
+    "retrieved_utc": "2026-12-02T21:23:30.878888+00:00",
+    "total": 407
+  },
+  {
+    "file": "data/raw/2014_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2014/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "040cec76fda2eb6f69d7171368f4e160a8a30a045c5ee01105bc1bb94de13951",
+    "retrieved_utc": "2026-12-02T21:23:32.073174+00:00",
+    "total": 407
+  },
+  {
+    "file": "data/raw/2014_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2014/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "7fdca2111e493f0461176e8c993eced0311e1b6f7195c332a7a0616e98a1dc27",
+    "retrieved_utc": "2026-12-02T21:23:33.165590+00:00",
+    "total": 407
+  },
+  {
+    "file": "data/raw/2014_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2014.json?limit=100",
+    "kind": "calendar",
+    "sha256": "41c2149c357c526c9e004896b9bb0ede01f86b5e38a413020e1ecde818732792",
+    "retrieved_utc": "2026-12-02T21:27:20.996618+00:00",
+    "total": 19
+  },
+  {
+    "file": "data/raw/2015_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2015/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "ceecbe6d956a9edbe1f38adf91f89bb4bec9f3e80e462d8895ac04cc561494c1",
+    "retrieved_utc": "2026-12-02T21:23:34.378992+00:00",
+    "total": 378
+  },
+  {
+    "file": "data/raw/2015_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2015/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "979298cb253a79cdec73a0843fe3d15c1040f5352b4f03633e145a12ddd44418",
+    "retrieved_utc": "2026-12-02T21:23:35.626483+00:00",
+    "total": 378
+  },
+  {
+    "file": "data/raw/2015_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2015/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "8dcb689cad76dae9de32af43460eafb6c4052dd7977bce1f96d3517cb3120173",
+    "retrieved_utc": "2026-12-02T21:23:37.018915+00:00",
+    "total": 378
+  },
+  {
+    "file": "data/raw/2015_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2015/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "b81dc286058e165f697d43af28d1225b5e7042115e957ba49f4a4bcd3bb644e8",
+    "retrieved_utc": "2026-12-02T21:23:38.246888+00:00",
+    "total": 378
+  },
+  {
+    "file": "data/raw/2015_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2015.json?limit=100",
+    "kind": "calendar",
+    "sha256": "15fa78370220550b0a00aed57cbb6b15f4f8f2ce2c81be10de7736cc380233b5",
+    "retrieved_utc": "2026-12-02T21:27:23.164421+00:00",
+    "total": 19
+  },
+  {
+    "file": "data/raw/2016_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2016/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "15f1a71601266593ed7f70564a5e26d11b7b6bed397d0c2fbd6920b5c630e21c",
+    "retrieved_utc": "2026-12-02T21:23:39.446581+00:00",
+    "total": 462
+  },
+  {
+    "file": "data/raw/2016_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2016/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "4fbb844278c765de3960bbe5a61db715b7ab7634eaa956758c44679745cc43b7",
+    "retrieved_utc": "2026-12-02T21:23:40.600912+00:00",
+    "total": 462
+  },
+  {
+    "file": "data/raw/2016_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2016/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "0e9a7fd9b505412197619b89a67fba2ec302d95a2f2662f2c829b903b47c37d0",
+    "retrieved_utc": "2026-12-02T21:23:41.779217+00:00",
+    "total": 462
+  },
+  {
+    "file": "data/raw/2016_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2016/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "3927b9603250cfb2c765b39ab2e006d31607d2738ef014fbd7736d4eb571a9f0",
+    "retrieved_utc": "2026-12-02T21:23:43.001618+00:00",
+    "total": 462
+  },
+  {
+    "file": "data/raw/2016_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2016/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "ea27346241361a9ba7e9b62667f7147d5d5416cbbe72ead4492d2795b4cf958f",
+    "retrieved_utc": "2026-12-02T21:23:44.192284+00:00",
+    "total": 462
+  },
+  {
+    "file": "data/raw/2016_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2016.json?limit=100",
+    "kind": "calendar",
+    "sha256": "02daa1222f95f638ba732e16fd6b38240d3ab1318f0911eccce113c54a9d950d",
+    "retrieved_utc": "2026-12-02T21:27:25.300461+00:00",
+    "total": 21
+  },
+  {
+    "file": "data/raw/2017_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2017/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "30ac9764328b0fa22f61f991891b3f7083e5877eed81ae96aa9c9d4f0d53ecc6",
+    "retrieved_utc": "2026-12-02T21:23:45.106437+00:00",
+    "total": 400
+  },
+  {
+    "file": "data/raw/2017_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2017/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "5038f4ca30c44f0231c3006321601bc02bb50532d06a40d0f0e3df7a4a6af000",
+    "retrieved_utc": "2026-12-02T21:23:46.334807+00:00",
+    "total": 400
+  },
+  {
+    "file": "data/raw/2017_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2017/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "5785d5716d4836439b2250b59ff541674b02a355bb9cf431982b3ae6b16deedc",
+    "retrieved_utc": "2026-12-02T21:23:47.701555+00:00",
+    "total": 400
+  },
+  {
+    "file": "data/raw/2017_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2017/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "9ee38c6d33d47c2801395db30f8b08532ca8327c6063d404417051463de4ecaf",
+    "retrieved_utc": "2026-12-02T21:23:48.998275+00:00",
+    "total": 400
+  },
+  {
+    "file": "data/raw/2017_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2017.json?limit=100",
+    "kind": "calendar",
+    "sha256": "c220df65bc04bceebd889b3c628020de04dff890a80d1acea98599a4b56ee936",
+    "retrieved_utc": "2026-12-02T21:27:27.471132+00:00",
+    "total": 20
+  },
+  {
+    "file": "data/raw/2018_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2018/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "6c7494c9b3ce65efa3a421c15c395ec7166d818806b43c1ad4a7e0401b96936f",
+    "retrieved_utc": "2026-12-02T21:23:50.164197+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2018_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2018/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "1b4ef252336b0c8422224481b023db47c9fd041537df944be5caa2a3b8f6e0bd",
+    "retrieved_utc": "2026-12-02T21:23:56.603803+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2018_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2018/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "350c1fa11c71c373a27aef4acfb944cbc5e87b8d4554d2e865364164cc33b67a",
+    "retrieved_utc": "2026-12-02T21:24:28.481653+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2018_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2018/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "ca0670da915f38a61e7872fe1b1879b930b278570f820e386768bc473ea4f93a",
+    "retrieved_utc": "2026-12-02T21:24:29.964692+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2018_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2018/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "de1de0b2803784aa48cae25e3c0f4055db2ead3a947db08d2191805b4414bc6a",
+    "retrieved_utc": "2026-12-02T21:24:31.294276+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2018_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2018.json?limit=100",
+    "kind": "calendar",
+    "sha256": "f10b3e4652d3b682269c5ed6f931f390b34f9529ef4042dc3e215577a009505e",
+    "retrieved_utc": "2026-12-02T21:27:29.623980+00:00",
+    "total": 21
+  },
+  {
+    "file": "data/raw/2019_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2019/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "135764aeaea236ef525b211b31d6b07979ba08058eb049c5267fb2367e50e3a3",
+    "retrieved_utc": "2026-12-02T21:24:32.625983+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2019_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2019/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "a11c0e7dff58a3edf75dcfbf0d6a80b74543a556badb0c9fe870e849b3cb301d",
+    "retrieved_utc": "2026-12-02T21:24:33.794714+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2019_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2019/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "c82b66eae47b958257b1a431f2d9e0cd29bdd03cd0e6feee47735764a05a0c8c",
+    "retrieved_utc": "2026-12-02T21:24:34.969827+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2019_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2019/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "566ee93c47ab59e5fb86bad8247669138cb66eeb580d5a87967897ea15435195",
+    "retrieved_utc": "2026-12-02T21:24:36.513609+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2019_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2019/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "407fcf22fef9550cf407f51856e1764d3f0e148fc1da67f15dedd483c42d8159",
+    "retrieved_utc": "2026-12-02T21:24:53.104642+00:00",
+    "total": 420
+  },
+  {
+    "file": "data/raw/2019_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2019.json?limit=100",
+    "kind": "calendar",
+    "sha256": "0238ee2f51849e1b591607a1227e5277c8264802cdc99cb9b8a14d629dc97743",
+    "retrieved_utc": "2026-12-02T21:27:31.759313+00:00",
+    "total": 21
+  },
+  {
+    "file": "data/raw/2020_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2020/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "be212999e9585c6fe455d362f19ecab7d9a8910f6a8dff49bd85f0c5ea653086",
+    "retrieved_utc": "2026-12-02T21:24:59.739768+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2020_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2020/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "9efd8396627a892e04ee91af8df7d03b54aa4ff3a6911c2758002dc5887c7566",
+    "retrieved_utc": "2026-12-02T21:25:31.713935+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2020_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2020/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "7d61fb47857d583c06e900bdafc6901c8d81d21208ec86087dbeadb938c377c6",
+    "retrieved_utc": "2026-12-02T21:25:32.909525+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2020_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2020/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "386f7c331e4752fe65cbededf70f1460d81af9c833a5b49b0f7a60d04f3858d1",
+    "retrieved_utc": "2026-12-02T21:25:34.053138+00:00",
+    "total": 340
+  },
+  {
+    "file": "data/raw/2020_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2020.json?limit=100",
+    "kind": "calendar",
+    "sha256": "38c2395bbfc10277c7007fd038d6af7a4da87c87b00372dc6741d00eaa3d1bd4",
+    "retrieved_utc": "2026-12-02T21:27:34.104159+00:00",
+    "total": 17
+  },
+  {
+    "file": "data/raw/2021_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2021/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "0aa47f2bb623f21f8472aa460fb3e2e7c933734e5bbe0bb45f70229570916b65",
+    "retrieved_utc": "2026-12-02T21:25:35.255776+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2021_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2021/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "ad015058b7c058bd531f2f6367e62a61627e6b924d71f0101ce00626120ff5a4",
+    "retrieved_utc": "2026-12-02T21:25:36.671921+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2021_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2021/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "c7fe4c18f5c591c19755ab256ef6a20ab83a1ee6b9b784269510293d33d581bb",
+    "retrieved_utc": "2026-12-02T21:25:37.864980+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2021_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2021/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "94145b6d00a540ed22189b02fa1710709636f234435cebb85e11ab706293ae4b",
+    "retrieved_utc": "2026-12-02T21:25:39.096041+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2021_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2021/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "23aec5e324d758171a33f4b350a60e6704defa9be50e9299bceb3a1adc0b5772",
+    "retrieved_utc": "2026-12-02T21:25:40.243526+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2021_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2021.json?limit=100",
+    "kind": "calendar",
+    "sha256": "064a07a473e36e6c55cc0ff6a301e8febc6b92d06e0bd58a219e60dbbec98149",
+    "retrieved_utc": "2026-12-02T21:27:36.228379+00:00",
+    "total": 22
+  },
+  {
+    "file": "data/raw/2022_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2022/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "ed4d1c069b7ca52b85f4427008580d122c66e717f40c1bbfa7546c39ba799702",
+    "retrieved_utc": "2026-12-02T21:25:41.417158+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2022_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2022/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "580b27b746e58fcddb29190ae38cf37afac80d874da30bd973a9d9251984f19c",
+    "retrieved_utc": "2026-12-02T21:25:42.479321+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2022_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2022/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "d80eef9f59b7cf4c48d3ae6017fa24ed4443c3897030eced5ff3be789bc34af5",
+    "retrieved_utc": "2026-12-02T21:25:43.763071+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2022_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2022/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "aa74c7476fa29b96bdeb436f614fed2775c01e5613a5cdafc65e59c225b72710",
+    "retrieved_utc": "2026-12-02T21:25:45.019622+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2022_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2022/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "bf393e1e9609815e32982faacc6d6852db7db8918a9c3c91fa9f98f85b9ce0c7",
+    "retrieved_utc": "2026-12-02T21:25:51.679384+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2022_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2022.json?limit=100",
+    "kind": "calendar",
+    "sha256": "80344f4c631a7b6b9bd5a93fc313bf40aa5246bae259d0c4cfd277fd412ba93b",
+    "retrieved_utc": "2026-12-02T21:27:38.412611+00:00",
+    "total": 22
+  },
+  {
+    "file": "data/raw/2023_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2023/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "9770366c70f97f7b670669a2f20d42500f8772f883aad62c9adb58e224817db1",
+    "retrieved_utc": "2026-12-02T21:25:52.920163+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2023_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2023/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "0753a4fac5ce54116553fe64dc7502bcd4a586c8e53705b626e7673ea500f471",
+    "retrieved_utc": "2026-12-02T21:25:54.239272+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2023_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2023/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "52f3324010ead5a5299f68e87a8dfc0302a23df30b312b6dc2b4664e86434b17",
+    "retrieved_utc": "2026-12-02T21:25:55.416784+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2023_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2023/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "adc0a426ad5b8e331799b3e11982f3400d2f0202bca70a3b5fce2c06df6865f8",
+    "retrieved_utc": "2026-12-02T21:25:56.607144+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2023_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2023/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "dc7df4fa61c087b067c7641d95e9464ed10368fd3b21ddafaa383a0fdf389cf7",
+    "retrieved_utc": "2026-12-02T21:25:57.753834+00:00",
+    "total": 440
+  },
+  {
+    "file": "data/raw/2023_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2023.json?limit=100",
+    "kind": "calendar",
+    "sha256": "b297d4a56fbf7f89d3627ddbcb6ceb2e4b421f251bb0fe4d38d64bb5b5fd9987",
+    "retrieved_utc": "2026-12-02T21:27:40.545522+00:00",
+    "total": 22
+  },
+  {
+    "file": "data/raw/2024_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2024/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "f0135d5558a4df808a76368b4b4ac00518898c431bc17736203352ac4ef111e2",
+    "retrieved_utc": "2026-12-02T21:25:59.024919+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2024_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2024/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "aa881ef66c695389799424b0448d7c3e7de4ecfaa8bec51a8b81151fc7fbd008",
+    "retrieved_utc": "2026-12-02T21:26:00.439220+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2024_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2024/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "56b8fd3249093027d90b24c477175a09f7f240ed6fbbf5b17049366e5c7028a0",
+    "retrieved_utc": "2026-12-02T21:26:33.471567+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2024_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2024/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "7aa3720d9621324a9dc4db99bcf2f85da73c7bbd2495a226dfe58ed7487df552",
+    "retrieved_utc": "2026-12-02T21:26:34.890540+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2024_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2024/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "fc8799d8bce062b1136a4b08b2c05ad376ee372218674cf0576d389c5013ad07",
+    "retrieved_utc": "2026-12-02T21:26:36.117361+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2024_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2024.json?limit=100",
+    "kind": "calendar",
+    "sha256": "690e1b73e6f639967e94878b0ddf747396eebd2bd840bd2a72f8a8a2740bd4d7",
+    "retrieved_utc": "2026-12-02T21:27:42.685971+00:00",
+    "total": 24
+  },
+  {
+    "file": "data/raw/2025_0.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/results.json?limit=100&offset=0",
+    "kind": "results",
+    "sha256": "8537c8d06ef21cb7d18875600c0541d54942ac2028f1b968e689396bb38efc3d",
+    "retrieved_utc": "2026-12-02T21:26:37.363176+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2025_100.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/results.json?limit=100&offset=100",
+    "kind": "results",
+    "sha256": "7974425c887d26e57bfaea73bba1680632b41d9d9c8475294bb2b7f1a130f67b",
+    "retrieved_utc": "2026-12-02T21:26:38.678506+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2025_200.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/results.json?limit=100&offset=200",
+    "kind": "results",
+    "sha256": "7fd99c338d834eef59e2b9bc39d134729ff9111bcb4fee9aa86c8cb6dfbf96c6",
+    "retrieved_utc": "2026-12-02T21:26:40.116104+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2025_300.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/results.json?limit=100&offset=300",
+    "kind": "results",
+    "sha256": "6568df28863aaa3b478c7e7ee401c2604e9347576f1f9e8eaeb8be13c9b3ca08",
+    "retrieved_utc": "2026-12-02T21:26:41.550713+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2025_400.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2025/results.json?limit=100&offset=400",
+    "kind": "results",
+    "sha256": "74e5b8e8791d40d9a5be10171f129e32542f108a0177e5b94781947c965e4192",
+    "retrieved_utc": "2026-12-02T21:26:42.744978+00:00",
+    "total": 479
+  },
+  {
+    "file": "data/raw/2025_calendar.json",
+    "url": "https://api.jolpi.ca/ergast/f1/2025.json?limit=100",
+    "kind": "calendar",
+    "sha256": "a4979f3a271f10dc85378f2732fe030fa56f37670ddfe6d80b157ffa57f52b83",
+    "retrieved_utc": "2026-12-02T21:27:44.755474+00:00",
+    "total": 24
+  }
+]

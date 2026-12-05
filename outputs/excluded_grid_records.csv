@@ -1,0 +1,94 @@
+season,round,race,date,circuit,driver,driver_name,constructor,team,position,grid,status,race_id,podium,reason
+2000,2,Brazilian Grand Prix,2000-03-26,interlagos,diniz,Pedro Diniz,sauber,Sauber,21,0,Safety concerns,2000_2,0,zero grid
+2000,2,Brazilian Grand Prix,2000-03-26,interlagos,salo,Mika Salo,sauber,Sauber,22,0,Safety concerns,2000_2,0,zero grid
+2002,11,French Grand Prix,2002-07-21,magny_cours,fisichella,Giancarlo Fisichella,jordan,Jordan,22,0,Injury,2002_11,0,zero grid
+2005,9,United States Grand Prix,2005-06-19,indianapolis,trulli,Jarno Trulli,toyota,Toyota,7,1,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,raikkonen,Kimi Räikkönen,mclaren,McLaren,8,2,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,button,Jenson Button,bar,BAR,9,3,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,fisichella,Giancarlo Fisichella,renault,Renault,10,4,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,alonso,Fernando Alonso,renault,Renault,11,6,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,sato,Takuma Sato,bar,BAR,12,8,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,webber,Mark Webber,williams,Williams,13,9,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,massa,Felipe Massa,sauber,Sauber,14,10,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,montoya,Juan Pablo Montoya,mclaren,McLaren,15,11,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,villeneuve,Jacques Villeneuve,sauber,Sauber,16,12,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,zonta,Ricardo Zonta,toyota,Toyota,17,13,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,klien,Christian Klien,red_bull,Red Bull,18,14,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,heidfeld,Nick Heidfeld,williams,Williams,19,15,Withdrew,2005_9,0,non-starter
+2005,9,United States Grand Prix,2005-06-19,indianapolis,coulthard,David Coulthard,red_bull,Red Bull,20,16,Withdrew,2005_9,0,non-starter
+2009,10,Hungarian Grand Prix,2009-07-26,hungaroring,massa,Felipe Massa,ferrari,Ferrari,20,0,Withdrew,2009_10,0,non-starter
+2011,6,Monaco Grand Prix,2011-05-29,monaco,perez,Sergio Pérez,sauber,Sauber,24,0,Injury,2011_6,0,zero grid
+2012,8,European Grand Prix,2012-06-24,valencia,glock,Timo Glock,marussia,Marussia,24,0,Withdrew,2012_8,0,non-starter
+2013,2,Malaysian Grand Prix,2013-03-24,sepang,button,Jenson Button,mclaren,McLaren,17,7,Withdrew,2013_2,0,non-starter
+2014,2,Malaysian Grand Prix,2014-03-30,sepang,perez,Sergio Pérez,force_india,Force India,22,14,Withdrew,2014_2,0,non-starter
+2014,6,Monaco Grand Prix,2014-05-25,monaco,maldonado,Pastor Maldonado,lotus_f1,Lotus F1,22,15,Withdrew,2014_6,0,non-starter
+2015,1,Australian Grand Prix,2015-03-15,albert_park,kvyat,Daniil Kvyat,red_bull,Red Bull,16,12,Withdrew,2015_1,0,non-starter
+2015,1,Australian Grand Prix,2015-03-15,albert_park,kevin_magnussen,Kevin Magnussen,mclaren,McLaren,17,17,Withdrew,2015_1,0,non-starter
+2015,1,Australian Grand Prix,2015-03-15,albert_park,bottas,Valtteri Bottas,williams,Williams,18,0,Withdrew,2015_1,0,non-starter
+2015,2,Malaysian Grand Prix,2015-03-29,sepang,stevens,Will Stevens,manor,Manor Marussia,20,0,Fuel system,2015_2,0,zero grid
+2015,6,Monaco Grand Prix,2015-05-24,monaco,sainz,Carlos Sainz,toro_rosso,Toro Rosso,10,0,Finished,2015_6,0,zero grid
+2016,6,Monaco Grand Prix,2016-05-29,monaco,nasr,Felipe Nasr,sauber,Sauber,17,0,Retired,2016_6,0,zero grid
+2016,6,Monaco Grand Prix,2016-05-29,monaco,max_verstappen,Max Verstappen,red_bull,Red Bull,18,0,Accident,2016_6,0,zero grid
+2016,9,Austrian Grand Prix,2016-07-03,red_bull_ring,massa,Felipe Massa,williams,Williams,20,0,Brakes,2016_9,0,zero grid
+2016,9,Austrian Grand Prix,2016-07-03,red_bull_ring,kvyat,Daniil Kvyat,toro_rosso,Toro Rosso,22,0,Retired,2016_9,0,zero grid
+2016,15,Singapore Grand Prix,2016-09-18,marina_bay,grosjean,Romain Grosjean,haas,Haas F1 Team,22,20,Withdrew,2016_15,0,non-starter
+2016,20,Brazilian Grand Prix,2016-11-13,interlagos,grosjean,Romain Grosjean,haas,Haas F1 Team,22,7,Withdrew,2016_20,0,non-starter
+2017,1,Australian Grand Prix,2017-03-26,albert_park,ricciardo,Daniel Ricciardo,red_bull,Red Bull,17,0,Power Unit,2017_1,0,zero grid
+2017,15,Malaysian Grand Prix,2017-10-01,sepang,raikkonen,Kimi Räikkönen,ferrari,Ferrari,20,0,Battery,2017_15,0,zero grid
+2018,10,British Grand Prix,2018-07-08,silverstone,brendon_hartley,Brendon Hartley,toro_rosso,Toro Rosso,20,0,Power Unit,2018_10,0,zero grid
+2019,3,Chinese Grand Prix,2019-04-14,shanghai,albon,Alexander Albon,toro_rosso,Toro Rosso,10,0,+1 Lap,2019_3,0,zero grid
+2019,4,Azerbaijan Grand Prix,2019-04-28,baku,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo,10,0,+1 Lap,2019_4,0,zero grid
+2019,4,Azerbaijan Grand Prix,2019-04-28,baku,kubica,Robert Kubica,williams,Williams,16,0,+2 Laps,2019_4,0,zero grid
+2019,4,Azerbaijan Grand Prix,2019-04-28,baku,gasly,Pierre Gasly,red_bull,Red Bull,17,0,Transmission,2019_4,0,zero grid
+2019,5,Spanish Grand Prix,2019-05-12,catalunya,hulkenberg,Nico Hülkenberg,renault,Renault,13,0,Finished,2019_5,0,zero grid
+2019,7,Canadian Grand Prix,2019-06-09,villeneuve,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team,17,0,+2 Laps,2019_7,0,zero grid
+2019,9,Austrian Grand Prix,2019-06-30,red_bull_ring,russell,George Russell,williams,Williams,18,0,+2 Laps,2019_9,0,zero grid
+2019,13,Belgian Grand Prix,2019-09-01,spa,kubica,Robert Kubica,williams,Williams,17,0,+1 Lap,2019_13,0,zero grid
+2019,14,Italian Grand Prix,2019-09-08,monza,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo,15,0,+1 Lap,2019_14,0,zero grid
+2019,16,Russian Grand Prix,2019-09-29,sochi,albon,Alexander Albon,red_bull,Red Bull,5,0,Finished,2019_16,0,zero grid
+2019,17,Japanese Grand Prix,2019-10-13,suzuka,kubica,Robert Kubica,williams,Williams,17,0,+2 Laps,2019_17,0,zero grid
+2019,18,Mexican Grand Prix,2019-10-27,rodriguez,norris,Lando Norris,mclaren,McLaren,20,8,Withdrew,2019_18,0,non-starter
+2019,19,United States Grand Prix,2019-11-03,americas,perez,Sergio Pérez,racing_point,Racing Point,10,0,+1 Lap,2019_19,0,zero grid
+2020,2,Styrian Grand Prix,2020-07-12,red_bull_ring,grosjean,Romain Grosjean,haas,Haas F1 Team,13,0,+1 Lap,2020_2,0,zero grid
+2020,3,Hungarian Grand Prix,2020-07-19,hungaroring,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team,10,0,+1 Lap,2020_3,0,zero grid
+2020,3,Hungarian Grand Prix,2020-07-19,hungaroring,grosjean,Romain Grosjean,haas,Haas F1 Team,16,0,+1 Lap,2020_3,0,zero grid
+2020,14,Turkish Grand Prix,2020-11-15,istanbul,russell,George Russell,williams,Williams,16,0,+1 Lap,2020_14,0,zero grid
+2020,14,Turkish Grand Prix,2020-11-15,istanbul,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team,17,13,Withdrew,2020_14,0,non-starter
+2020,14,Turkish Grand Prix,2020-11-15,istanbul,latifi,Nicholas Latifi,williams,Williams,19,0,Collision damage,2020_14,0,zero grid
+2021,1,Bahrain Grand Prix,2021-03-28,bahrain,perez,Sergio Pérez,red_bull,Red Bull,5,0,Finished,2021_1,0,zero grid
+2021,2,Emilia Romagna Grand Prix,2021-04-18,imola,vettel,Sebastian Vettel,aston_martin,Aston Martin,15,0,Gearbox,2021_2,0,zero grid
+2021,7,French Grand Prix,2021-06-20,ricard,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,13,0,+1 Lap,2021_7,0,zero grid
+2021,10,British Grand Prix,2021-07-18,silverstone,perez,Sergio Pérez,red_bull,Red Bull,16,0,+1 Lap,2021_10,0,zero grid
+2021,11,Hungarian Grand Prix,2021-08-01,hungaroring,giovinazzi,Antonio Giovinazzi,alfa,Alfa Romeo,13,0,+1 Lap,2021_11,0,zero grid
+2021,12,Belgian Grand Prix,2021-08-29,spa,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo,18,0,Finished,2021_12,0,zero grid
+2021,12,Belgian Grand Prix,2021-08-29,spa,perez,Sergio Pérez,red_bull,Red Bull,19,0,Finished,2021_12,0,zero grid
+2021,13,Dutch Grand Prix,2021-09-05,zandvoort,perez,Sergio Pérez,red_bull,Red Bull,8,0,+1 Lap,2021_13,0,zero grid
+2021,13,Dutch Grand Prix,2021-09-05,zandvoort,latifi,Nicholas Latifi,williams,Williams,16,0,+2 Laps,2021_13,0,zero grid
+2021,14,Italian Grand Prix,2021-09-12,monza,gasly,Pierre Gasly,alphatauri,AlphaTauri,19,0,Suspension,2021_14,0,zero grid
+2021,14,Italian Grand Prix,2021-09-12,monza,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,20,0,Brakes,2021_14,0,zero grid
+2021,19,São Paulo Grand Prix,2021-11-14,interlagos,raikkonen,Kimi Räikkönen,alfa,Alfa Romeo,12,0,+1 Lap,2021_19,0,zero grid
+2022,2,Saudi Arabian Grand Prix,2022-03-27,jeddah,mick_schumacher,Mick Schumacher,haas,Haas F1 Team,20,0,Withdrew,2022_2,0,non-starter
+2022,4,Emilia Romagna Grand Prix,2022-04-24,imola,zhou,Guanyu Zhou,alfa,Alfa Romeo,15,0,+1 Lap,2022_4,0,zero grid
+2022,5,Miami Grand Prix,2022-05-08,miami,stroll,Lance Stroll,aston_martin,Aston Martin,10,0,Finished,2022_5,0,zero grid
+2022,5,Miami Grand Prix,2022-05-08,miami,vettel,Sebastian Vettel,aston_martin,Aston Martin,17,0,Collision,2022_5,0,zero grid
+2022,11,Austrian Grand Prix,2022-07-10,red_bull_ring,bottas,Valtteri Bottas,alfa,Alfa Romeo,11,0,+1 Lap,2022_11,0,zero grid
+2022,13,Hungarian Grand Prix,2022-07-31,hungaroring,gasly,Pierre Gasly,alphatauri,AlphaTauri,12,0,+1 Lap,2022_13,0,zero grid
+2022,14,Belgian Grand Prix,2022-08-28,spa,gasly,Pierre Gasly,alphatauri,AlphaTauri,9,0,Finished,2022_14,0,zero grid
+2022,14,Belgian Grand Prix,2022-08-28,spa,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,13,0,Finished,2022_14,0,zero grid
+2022,17,Singapore Grand Prix,2022-10-02,marina_bay,russell,George Russell,mercedes,Mercedes,14,0,+2 Laps,2022_17,0,zero grid
+2022,19,United States Grand Prix,2022-10-23,americas,ocon,Esteban Ocon,alpine,Alpine F1 Team,11,0,Finished,2022_19,0,zero grid
+2022,21,São Paulo Grand Prix,2022-11-13,interlagos,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,17,0,+1 Lap,2022_21,0,zero grid
+2023,13,Dutch Grand Prix,2023-08-27,zandvoort,kevin_magnussen,Kevin Magnussen,haas,Haas F1 Team,16,0,Finished,2023_13,0,zero grid
+2023,14,Italian Grand Prix,2023-09-03,monza,tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,20,11,Did not start,2023_14,0,non-starter
+2023,15,Singapore Grand Prix,2023-09-17,marina_bay,stroll,Lance Stroll,aston_martin,Aston Martin,20,0,Withdrew,2023_15,0,non-starter
+2023,17,Qatar Grand Prix,2023-10-08,losail,sainz,Carlos Sainz,ferrari,Ferrari,20,12,Did not start,2023_17,0,non-starter
+2023,19,Mexico City Grand Prix,2023-10-29,rodriguez,stroll,Lance Stroll,aston_martin,Aston Martin,17,0,Collision damage,2023_19,0,zero grid
+2023,19,Mexico City Grand Prix,2023-10-29,rodriguez,alonso,Fernando Alonso,aston_martin,Aston Martin,18,13,Withdrew,2023_19,0,non-starter
+2023,20,São Paulo Grand Prix,2023-11-05,interlagos,leclerc,Charles Leclerc,ferrari,Ferrari,20,2,Did not start,2023_20,0,non-starter
+2024,12,British Grand Prix,2024-07-07,silverstone,gasly,Pierre Gasly,alpine,Alpine F1 Team,20,19,Did not start,2024_12,0,non-starter
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,ocon,Esteban Ocon,alpine,Alpine F1 Team,13,0,Lapped,2024_20,0,zero grid
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,albon,Alexander Albon,williams,Williams,18,7,Did not start,2024_21,0,non-starter
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,stroll,Lance Stroll,aston_martin,Aston Martin,19,10,Did not start,2024_21,0,non-starter
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,sainz,Carlos Sainz,williams,Williams,20,19,Did not start,2025_11,0,non-starter
+2025,12,British Grand Prix,2025-07-06,silverstone,colapinto,Franco Colapinto,alpine,Alpine F1 Team,20,20,Did not start,2025_12,0,non-starter
+2025,16,Italian Grand Prix,2025-09-07,monza,hulkenberg,Nico Hülkenberg,sauber,Sauber,20,12,Did not start,2025_16,0,non-starter

@@ -1,0 +1,61 @@
+{
+  "result_rows": 10550,
+  "races": 503,
+  "eligible_grid_rows": 10457,
+  "excluded_rows": 93,
+  "common_circuits": 17,
+  "model_rows": 7579,
+  "model_races": 364,
+  "shortest_season_races": 16,
+  "seed": 512,
+  "flagged": [
+    {
+      "season": 2013,
+      "level": "driver"
+    },
+    {
+      "season": 2020,
+      "level": "driver"
+    },
+    {
+      "season": 2022,
+      "level": "driver"
+    },
+    {
+      "season": 2023,
+      "level": "driver"
+    },
+    {
+      "season": 2023,
+      "level": "constructor"
+    }
+  ],
+  "team_lowest": {
+    "season": 2024,
+    "win_hhi": 0.2743055555555556,
+    "podium_hhi": 0.2573302469135803,
+    "win_distinct": 4,
+    "win_top_share": 0.375
+  },
+  "team_highest": {
+    "season": 2023,
+    "win_hhi": 0.913223140495868,
+    "podium_hhi": 0.2741046831955922,
+    "win_distinct": 2,
+    "win_top_share": 0.9545454545454546
+  },
+  "driver_lowest": {
+    "season": 2012,
+    "win_hhi": 0.165,
+    "podium_hhi": 0.12444444444444445,
+    "win_distinct": 8,
+    "win_top_share": 0.25
+  },
+  "driver_highest": {
+    "season": 2023,
+    "win_hhi": 0.756198347107438,
+    "podium_hhi": 0.16666666666666666,
+    "win_distinct": 3,
+    "win_top_share": 0.8636363636363636
+  }
+}
