@@ -1,0 +1,36 @@
+{
+  "features": [
+    "constructor",
+    "driver",
+    "circuit",
+    "grid",
+    "season"
+  ],
+  "architecture": [
+    193,
+    32,
+    16,
+    1
+  ],
+  "activation": "ReLU hidden layers and sigmoid output",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "alpha": 0.01,
+  "batch_size": 128,
+  "selected_epochs": 4,
+  "selected_C": 0.1,
+  "primary_seed": 512,
+  "additional_seeds": [
+    1024,
+    2048
+  ],
+  "initial_fit": "2000-2019",
+  "validation": "2020-2021",
+  "refit": "2000-2021",
+  "test": "2022-2025",
+  "refit_rows": 8644,
+  "test_rows": 1813,
+  "test_races": 92,
+  "bootstrap_draws": 2000,
+  "retrospective": true
+}

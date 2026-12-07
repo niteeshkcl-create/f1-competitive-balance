@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "message": "Optimization terminated successfully.",
+  "max_abs_gradient": 8.800657129270917e-06,
+  "warnings": [],
+  "rows": 7579,
+  "races": 364,
+  "drivers": 128,
+  "team_seasons": 276,
+  "seasons": 26
+}

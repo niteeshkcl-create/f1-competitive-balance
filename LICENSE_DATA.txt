@@ -1,6 +1,8 @@
 Jolpica F1 data and adapted datasets: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
 Attribution: Jolpica F1, https://api.jolpi.ca/ergast/f1/
-Modifications: flattening, cleaning, derived variables and aggregates as documented in F1_Final_Report.ipynb.
+Snapshot: December 2, 2026; exact request timestamps are in data/manifest.json.
+Modifications: flattening, documented exclusions, derived variables, aggregation, and model-analysis tables as described in F1_Final_Report.ipynb.
 License deed: https://creativecommons.org/licenses/by-nc-sa/4.0/
 Legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
 Provider terms: https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md
+This data-license notice does not grant a separate software license to all code in this repository.
