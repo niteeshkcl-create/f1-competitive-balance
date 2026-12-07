@@ -1,0 +1,30 @@
+{
+  "checked_on": "2026-12-07",
+  "method": "Execute all notebook cells from an extraction of the prepared submission ZIP, using the tested Python environment and included cached inputs.",
+  "executed_code_cells": 17,
+  "code_error_outputs": 0,
+  "numeric_csv_files_reproduced_exactly": 18,
+  "csv_sha256": {
+    "outputs/prediction_paired_bootstrap.csv": "ff6973720cb9a7cd7fc864d8f69352d320080da0fe833f23fdeb42fc9cb84981",
+    "outputs/prediction_metrics.csv": "8761babb9317179d3560a748ee2a40e80a2a89354c931f12affc72a6c6f94b1d",
+    "outputs/validation.csv": "41742f10ce76ae3625df9ebfbba5f778f61bf754311cf00ca314741e8796c809",
+    "outputs/common_circuit_rates.csv": "2ef5f8e88fdf5fbe1df26d030e8412932800fe095e6a375daf801787085c23d2",
+    "outputs/zero_grid_sensitivity.csv": "6e4a501fe08a8f7729eb39c242be9d9301fa15141a56a8506e93b5ad4a6d20ed",
+    "outputs/link_sensitivity.csv": "c58c670145e93043a5fdc750d4ffa2d76876647dcf03484dca4e5778ef358968",
+    "outputs/excluded_grid_records.csv": "5d954dd71925d85bf22a0056e9e75e82fc7afb650cf09a42395ef493aad9d84e",
+    "outputs/logistic_tuning.csv": "4a7b818d122a8aaccb2cbb0e650fff7486532c863a1b440dfff80f9fb483809a",
+    "outputs/heldout_predictions.csv": "2ee4a5f8d564181b81d4779d82f05454647107b2045403a19ca22bb3624fc40e",
+    "outputs/grid_rates.csv": "a7ee0cf48adab156aa71f1c3f4b2ef2e63140628c1dc5b836a25e09d5de78ca7",
+    "outputs/neural_seed_sensitivity.csv": "825ab957f279a8a49fd8fb993682a4908152297596428434b8316b2a8aad81fa",
+    "outputs/hierarchical_contrasts.csv": "884d9a574ba0600459bcbf177345e9f721561ad2750164d6ebe09c5359f7eb41",
+    "outputs/period_contrasts.csv": "22db89dea6bbad3913043a0cdb2fe21528a62500acad4992406c2c1e2f33f7a6",
+    "outputs/season_metrics.csv": "556f789c04742080d85d125a105f1a8fde3599857b5a536195c974ac5a64ab29",
+    "outputs/adjusted_rates.csv": "3717750c6ceb0eb2dabe4a219cab44d42ffc84c70e21bd19d81e573c30f68b44",
+    "outputs/calendar_sensitivity.csv": "6bf232089df9f7b7694f28cc127913904e9b429095ff028d3a80b0897e3eb360",
+    "outputs/prediction_calibration_bins.csv": "e979f2f0f1481360cec0e16d28b3ab0a27a899275d065ca17f594e8d777b18ae",
+    "outputs/neural_training_history.csv": "35c43989b70de2588ec34ec4840b3d1bfcd62f290e29d27a1156a84007ad20a0"
+  },
+  "raw_manifest_checksums": "all matched",
+  "static_pdf_pages": 28,
+  "limitations": "Same dependency environment and hardware. Not an independent source audit or a cross-platform guarantee."
+}

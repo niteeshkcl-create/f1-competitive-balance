@@ -87,6 +87,10 @@ The processed table omits personal fields not needed for this study. Full raw pa
 - `predictive_logistic.joblib` and `predictive_neural.joblib`: optional trained models with preprocessing. Only load serialized files you trust; rerunning the notebook regenerates them.
 - `environment.json`: direct package versions.
 
+## Verification
+
+All 17 code cells ran successfully from an extraction of the submission ZIP. All 18 numerical CSV outputs matched the original run byte-for-byte in the tested environment. Raw snapshot checksums also matched. See [`outputs/reproduction_check.json`](outputs/reproduction_check.json). This verifies computation from the packaged inputs, not the external accuracy of the provider or every hardware/software environment.
+
 ## Data source, documentation, and license
 
 Data provider: **Jolpica F1**, <https://api.jolpi.ca/ergast/f1/>. This is the same source used in A4/A5. The snapshot was retrieved December 2, 2026; exact timestamps and request URLs are in the manifest. We flatten JSON, derive variables, document exclusions, and aggregate results. Attribution and changes also appear in [`LICENSE_DATA.txt`](LICENSE_DATA.txt).
